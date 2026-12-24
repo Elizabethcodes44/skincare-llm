@@ -1,0 +1,119 @@
+ERROR ANALYSIS: QLoRA run 3 + RAG on 124 test products
+
+Products with at least one error: 58 of 124
+Total errors: 102
+
+Errors by type:
+  Unmatched or invented ingredient: 32
+  Missing ingredient: 26
+  False irritant: 14
+  Extra formula: 9
+  Wrong verdict: 8
+  Missed irritant: 6
+  Wrong role: 5
+  Missing formula: 1
+  Wrong formula: 1
+
+All errors (product code | type | detail):
+  2016316099995 | Unmatched or invented ingredient | TETRASODIUM IMINODISUCCINATE
+  2016316099995 | Extra formula | PIROCTONE OLAMINE: model gave C16H30N2O3
+  26023717 | Unmatched or invented ingredient | AVENAS STRIGOSA SEED EXTRACT
+  26023717 | Missed irritant | ALCOHOL DENAT
+  3052505505105 | Unmatched or invented ingredient | OLUS OIL
+  3256223379677 | Missing ingredient | ACRYLATES COPOLYMER
+  3256223379677 | Wrong verdict | correct 'less' | model 'can'
+  3256224359418 | Missing ingredient | BUTYROSPERMUM PARKII BUTTER
+  3256224359418 | Unmatched or invented ingredient | BUTYROSPERMUM PARKII
+  3337873401243 | Missed irritant | ANISE ALCOHOL
+  3378872098195 | Missing ingredient | PEG-120 METHYL GLUCOSE DIOLEATE
+  3415900031479 | Missing ingredient | POLYGLYCERYL-6 ISOSTEARATE
+  3415900031479 | False irritant | LIMONENE
+  3415900031479 | False irritant | CITRAL
+  3415900031479 | False irritant | LINALOOL
+  3415900031479 | False irritant | CITRONELLOL
+  3415900031479 | False irritant | PARFUM
+  3415900031479 | False irritant | GERANIOL
+  3415900031479 | False irritant | AMYL CINNAMAL
+  3508240000271 | Missing ingredient | FAEX EXTRACT
+  3522930001577 | Missing ingredient | VITIS VINIFERA SEED OIL
+  3522930001577 | Missing ingredient | BUTYROSPERMUM PARKII BUTTER EXTRACT
+  3522930001577 | Unmatched or invented ingredient | BUTYROSPERMUM PARKII BUTTER
+  3522930003786 | Unmatched or invented ingredient | C14-22 ALCOHOLS
+  3660005020983 | Unmatched or invented ingredient | APHLOIA THEIFORMIS LEAF EXTRACT
+  3660005020983 | Wrong role | PRUNUS ARMENIACA KERNEL OIL: correct ['fragrance', 'skin conditioning'] | model ['skin conditioning']
+  3660005663180 | Missing ingredient | PRUNUS AMYGDALUS DULCIS OIL
+  3660005881881 | Unmatched or invented ingredient | COCO-CAPRYLATE/CAPRATE
+  2021092899998 | Unmatched or invented ingredient | CI 16035
+  2021092899998 | Extra formula | PIROCTONE OLAMINE: model gave C16H30N2O3
+  5200410700001 | Unmatched or invented ingredient | ALPHA-ISOMETHYL IONONE
+  5200410700001 | False irritant | ALPHA-ISOMETHYL IONONE
+  3770020070006 | Wrong verdict | correct 'less' | model 'can'
+  8690506473860 | Unmatched or invented ingredient | GLYCERYL STEARATE
+  8690506473860 | Unmatched or invented ingredient | ALGAE EXTRACT
+  4058172675379 | Unmatched or invented ingredient | UREA
+  3660005787756 | Missing ingredient | CAPRYLIC/CAPRIC TRIGLYCERIDE
+  3660005787756 | Unmatched or invented ingredient | POLY-SORBATE 60
+  4099100244809 | Missing ingredient | AVENA SATIVA KERNEL FLOUR
+  4099100244809 | Unmatched or invented ingredient | DIMETHICONE
+  00061342 | Missing ingredient | AQUA
+  00061342 | Missing ingredient | HAMAMELIS VIRGINIANA WATER
+  4008233123325 | Unmatched or invented ingredient | CITRUS AURANTIUM DULCIS PEEL OIL
+  8717591561989 | Missing ingredient | SACCHARIN
+  8717591561989 | Unmatched or invented ingredient | SODIUM SACCHARIN
+  8717591561989 | Missed irritant | EUGENOL
+  9300607761436 | Missing ingredient | AVENA SATIVA KERNEL OIL
+  6281006506428 | Missing formula | ALUMINUM HYDROXIDE: correct AlH3O3
+  4260189522816 | Missed irritant | EUGENOL
+  0062600650870 | Missing ingredient | AVENA SATIVA KERNEL FLOUR
+  0010181150081 | Missing ingredient | MICROCRYSTALLINE WAX
+  0010181150081 | Unmatched or invented ingredient | CERA MICROCRISTALLINA
+  0381370036456 | Missing ingredient | AVENA SATIVA KERNEL FLOUR
+  0381370042297 | Missing ingredient | AVENA SATIVA KERNEL FLOUR
+  0064323385138 | Wrong verdict | correct 'less' | model 'can'
+  4061459798418 | Missing ingredient | PEG-40/PPG-8 METHYLAMINOPROPYL/HYDROXYPROPYL DIMETHICONE COPOLYMER
+  4061459798418 | Wrong verdict | correct 'less' | model 'good'
+  8053630590016 | Missing ingredient | CAPRYLIC/CAPRIC TRIGLYCERIDE
+  8053630590009 | Missing ingredient | CAPRYLIC/CAPRIC TRIGLYCERIDE
+  5903031259841 | Unmatched or invented ingredient | PALMITOYL DIPEPTIDE-5 DIAMINOBUTYROYL HYDROXYTHREONINE
+  5903031259841 | Extra formula | TIN OXIDE: model gave O2Sn
+  5903031259841 | Extra formula | CYANOCOBALAMIN: model gave C63H88CoN14O14P
+  5903031259841 | False irritant | BENZALDEHYDE
+  5903031259841 | False irritant | SALICYLALDEHYDE
+  8059016840195 | Unmatched or invented ingredient | MALVA SYLVESTRIS LEAF EXTRACT
+  8059016840195 | Unmatched or invented ingredient | ALEURITES MOLUCCANA SEED OIL
+  8059016840195 | Unmatched or invented ingredient | CETEARETH-20
+  8683517124067 | Unmatched or invented ingredient | LAVANDULA ANGUSTIFOLIA EXTRACT
+  4792081039425 | Missing ingredient | VACCINIUM MACROCARPON FRUIT EXTRACT
+  00027606 | Unmatched or invented ingredient | ELAEIS GUINEENSIS OIL
+  0010181032806 | Unmatched or invented ingredient | AQUA
+  0010181032806 | Unmatched or invented ingredient | GARDENIA TAITENSIS FLOWER EXTRACT
+  3256223379653 | Unmatched or invented ingredient | ACRYLATES CROSSPOLYMER 4
+  3660005984537 | Missing ingredient | METHYLPROPANEDIOL
+  3660005984537 | Missing ingredient | PARFUM
+  4005808668212 | Wrong formula | SODIUM CHLORIDE: correct ClNa | model NaCl
+  8480010207170 | Wrong role | CHAMOMILLA RECUTITA FLOWER EXTRACT: correct ['fragrance', 'skin conditioning'] | model ['skin conditioning']
+  8480010207170 | False irritant | LIMONENE
+  0044386120174 | Extra formula | ALUMINA: model gave Al2O3
+  0044386120174 | Extra formula | TIN OXIDE: model gave O2Sn
+  8859870130018 | Missing ingredient | PHOSPHOLIPIDS
+  8859870130018 | Unmatched or invented ingredient | POLYGLYCERYL-10 DIOLEATE
+  8859870130018 | Unmatched or invented ingredient | ALPHA-GLUCAN OLIGOSACCHARIDE
+  0010181058103 | Extra formula | SODIUM SULFITE: model gave Na2O3S
+  0810022915004 | Wrong role | CHAMOMILLA RECUTITA FLOWER EXTRACT: correct ['fragrance', 'skin conditioning'] | model ['skin conditioning']
+  0810022915004 | False irritant | ANISALDEHYDE
+  0810022915004 | False irritant | BENZALDEHYDE
+  0010181042645 | Wrong role | CHAMOMILLA RECUTITA FLOWER EXTRACT: correct ['fragrance', 'skin conditioning'] | model ['skin conditioning']
+  0637740948394 | Wrong verdict | correct 'less' | model 'can'
+  0610696515797 | Missed irritant | EUGENOL
+  7350104249618 | Wrong verdict | correct 'less' | model 'good'
+  7350104244835 | False irritant | BENZALDEHYDE
+  0637740949148 | Unmatched or invented ingredient | FLAVOURS
+  0637740949148 | Extra formula | ALUMINA: model gave Al2O3
+  0637740949148 | Wrong verdict | correct 'less' | model 'good'
+  0030772288542 | Unmatched or invented ingredient | BUTYROSPERMUM PARKII BUTTER
+  0834576005868 | Missing ingredient | PARFUM
+  0834576005868 | Wrong role | ACETYLATED LANOLIN ALCOHOL: correct ['emollient'] | model ['emollient', 'skin conditioning']
+  0834576005868 | Missed irritant | PARFUM
+  0834576005868 | Wrong verdict | correct 'can' | model 'good'
+  8859736300548 | Unmatched or invented ingredient | ACTINIDIA CHINENSIS EXTRACT
+  8859736300548 | Extra formula | PEG-40 STEARATE: model gave C20H40O3
