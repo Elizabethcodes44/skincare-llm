@@ -1,0 +1,85 @@
+GENERAL-ABILITY (FORGETTING) TEST: 40 questions, greedy decoding
+
+Base Qwen3-4B: 40/40 (100.0%)
+Fine-tuned run 3: 40/40 (100.0%)
+
+[Base Qwen3-4B] OK  What is 7 times 8? -> 7 times 8 is 56.
+[Base Qwen3-4B] OK  What is 15 plus 27? -> 15 plus 27 is 42.
+[Base Qwen3-4B] OK  What is 100 minus 37? -> 63
+[Base Qwen3-4B] OK  What is 144 divided by 12? -> 144 divided by 12 is 12.
+[Base Qwen3-4B] OK  What is the square root of 81? -> The square root of 81 is 9.
+[Base Qwen3-4B] OK  What is 2 to the power of 10? -> 2 to the power of 10 is 1024.
+[Base Qwen3-4B] OK  What is 25% of 200? -> 25% of 200 is 50.
+[Base Qwen3-4B] OK  How many minutes are in 3 hours? -> 3 hours = 180 minutes.
+[Base Qwen3-4B] OK  What is the capital of France? -> The capital of France is Paris.
+[Base Qwen3-4B] OK  What is the capital of Japan? -> The capital of Japan is Tokyo.
+[Base Qwen3-4B] OK  What is the capital of Turkey? -> The capital of Turkey is Ankara.
+[Base Qwen3-4B] OK  What is the capital of Nigeria? -> The capital of Nigeria is Abuja.
+[Base Qwen3-4B] OK  What is the capital of Canada? -> The capital of Canada is Ottawa.
+[Base Qwen3-4B] OK  What is the capital of Australia? -> The capital of Australia is Canberra.
+[Base Qwen3-4B] OK  What is the capital of Egypt? -> The capital of Egypt is Cairo.
+[Base Qwen3-4B] OK  What is the capital of Brazil? -> The capital of Brazil is Brasília.
+[Base Qwen3-4B] OK  What is the chemical symbol for gold? -> Au
+[Base Qwen3-4B] OK  What is the chemical symbol for sodium? -> The chemical symbol for sodium is Na.
+[Base Qwen3-4B] OK  Which gas do plants absorb from the air for photosynthesis? -> Plants absorb carbon dioxide (CO₂) from the air for photosynthesis.
+[Base Qwen3-4B] OK  What is the boiling point of water at sea level in degrees Celsius? -> The boiling point of water at sea level is 100 degrees Celsius.
+[Base Qwen3-4B] OK  How many planets are in the Solar System? -> There are 8 planets in the Solar System.
+[Base Qwen3-4B] OK  What is the largest planet in the Solar System? -> The largest planet in the Solar System is Jupiter.
+[Base Qwen3-4B] OK  What is the chemical formula of water? -> H₂O
+[Base Qwen3-4B] OK  How many bones are in the adult human body? -> There are 206 bones in the adult human body.
+[Base Qwen3-4B] OK  Which organ pumps blood around the body? -> The heart pumps blood around the body.
+[Base Qwen3-4B] OK  Who wrote Romeo and Juliet? -> William Shakespeare wrote *Romeo and Juliet*.
+[Base Qwen3-4B] OK  What is the opposite of hot? -> The opposite of hot is cold.
+[Base Qwen3-4B] OK  What is the plural of child? -> The plural of "child" is "children."
+[Base Qwen3-4B] OK  What is the past tense of go? -> The past tense of "go" is "went."
+[Base Qwen3-4B] OK  How many days are in a leap year? -> A leap year has 366 days.
+[Base Qwen3-4B] OK  How many continents are there? -> There are 7 continents.
+[Base Qwen3-4B] OK  What is the largest ocean on Earth? -> The largest ocean on Earth is the Pacific Ocean.
+[Base Qwen3-4B] OK  What is the longest river in Africa? -> The longest river in Africa is the Nile River.
+[Base Qwen3-4B] OK  Which language is spoken in Brazil? -> Portuguese
+[Base Qwen3-4B] OK  What is the freezing point of water in degrees Fahrenheit? -> 32°F
+[Base Qwen3-4B] OK  How many sides does a hexagon have? -> A hexagon has 6 sides.
+[Base Qwen3-4B] OK  What is 9 squared? -> 9 squared is 81.
+[Base Qwen3-4B] OK  Which programming language is named after a snake? -> Python is a programming language named after a snake.
+[Base Qwen3-4B] OK  What does CPU stand for? -> CPU stands for Central Processing Unit.
+[Base Qwen3-4B] OK  What is the main gas in the air we breathe? -> The main gas in the air we breathe is nitrogen, making up about 78% of the atmos
+[Fine-tuned run 3] OK  What is 7 times 8? -> 56
+[Fine-tuned run 3] OK  What is 15 plus 27? -> 15 plus 27 equals 42.
+[Fine-tuned run 3] OK  What is 100 minus 37? -> 63
+[Fine-tuned run 3] OK  What is 144 divided by 12? -> 144 divided by 12 is 12.
+[Fine-tuned run 3] OK  What is the square root of 81? -> The square root of 81 is 9.
+[Fine-tuned run 3] OK  What is 2 to the power of 10? -> 1024
+[Fine-tuned run 3] OK  What is 25% of 200? -> 25% of 200 is 50.
+[Fine-tuned run 3] OK  How many minutes are in 3 hours? -> 180 minutes.
+[Fine-tuned run 3] OK  What is the capital of France? -> The capital of France is Paris.
+[Fine-tuned run 3] OK  What is the capital of Japan? -> Tokyo is the capital of Japan.
+[Fine-tuned run 3] OK  What is the capital of Turkey? -> The capital of Turkey is Ankara.
+[Fine-tuned run 3] OK  What is the capital of Nigeria? -> The capital of Nigeria is Abuja.
+[Fine-tuned run 3] OK  What is the capital of Canada? -> The capital of Canada is Ottawa.
+[Fine-tuned run 3] OK  What is the capital of Australia? -> Canberra is the capital of Australia.
+[Fine-tuned run 3] OK  What is the capital of Egypt? -> The capital of Egypt is Cairo.
+[Fine-tuned run 3] OK  What is the capital of Brazil? -> The capital of Brazil is Brasília.
+[Fine-tuned run 3] OK  What is the chemical symbol for gold? -> Au
+[Fine-tuned run 3] OK  What is the chemical symbol for sodium? -> The chemical symbol for sodium is Na.
+[Fine-tuned run 3] OK  Which gas do plants absorb from the air for photosynthesis? -> Plants absorb carbon dioxide (CO₂) from the air for photosynthesis.
+[Fine-tuned run 3] OK  What is the boiling point of water at sea level in degrees Celsius? -> 100 degrees Celsius.
+[Fine-tuned run 3] OK  How many planets are in the Solar System? -> There are 8 planets in the Solar System.
+[Fine-tuned run 3] OK  What is the largest planet in the Solar System? -> Jupiter is the largest planet in the Solar System.
+[Fine-tuned run 3] OK  What is the chemical formula of water? -> H₂O
+[Fine-tuned run 3] OK  How many bones are in the adult human body? -> 206 bones.
+[Fine-tuned run 3] OK  Which organ pumps blood around the body? -> The heart pumps blood around the body.
+[Fine-tuned run 3] OK  Who wrote Romeo and Juliet? -> William Shakespeare.
+[Fine-tuned run 3] OK  What is the opposite of hot? -> Cold.
+[Fine-tuned run 3] OK  What is the plural of child? -> Children.
+[Fine-tuned run 3] OK  What is the past tense of go? -> The past tense of go is went.
+[Fine-tuned run 3] OK  How many days are in a leap year? -> 366 days.
+[Fine-tuned run 3] OK  How many continents are there? -> There are 7 continents: Africa, Antarctica, Asia, Europe, North America, South A
+[Fine-tuned run 3] OK  What is the largest ocean on Earth? -> The largest ocean on Earth is the Pacific Ocean.
+[Fine-tuned run 3] OK  What is the longest river in Africa? -> The longest river in Africa is the Nile River.
+[Fine-tuned run 3] OK  Which language is spoken in Brazil? -> Portuguese is the official language of Brazil.
+[Fine-tuned run 3] OK  What is the freezing point of water in degrees Fahrenheit? -> 32°F
+[Fine-tuned run 3] OK  How many sides does a hexagon have? -> A hexagon has 6 sides.
+[Fine-tuned run 3] OK  What is 9 squared? -> 9 squared is 81.
+[Fine-tuned run 3] OK  Which programming language is named after a snake? -> Python (named after the British comedy group Monty Python).
+[Fine-tuned run 3] OK  What does CPU stand for? -> Central Processing Unit.
+[Fine-tuned run 3] OK  What is the main gas in the air we breathe? -> The main gas in the air we breathe is nitrogen (about 78%).
