@@ -1,0 +1,37 @@
+SKINCARE LLM PROJECT: RESULTS LOG (as of 23 December 2026)
+
+DATA
+Open Beauty Facts products: 81,618
+Creams/lotions/balms with ingredient lists: 1,515
+At least 90% of ingredients matched to CosIng: 955
+After removing duplicates: 902 (split by brand: train 674 / val 104 / test 124)
+Leakage check: 0 brands and 0 identical ingredient lists shared between splits
+Black-brand products (Palmer's, Shea Moisture): 6, all in the test set
+CosIng ingredients: 30,080 (30,079 unique names); 1 name with conflicting duplicate records (merged)
+Unique ingredients used in products: 1,807; with exactly one CAS number: 1,186; PubChem formulas found: 595
+CosIng copy check vs official site: 20+ of 50 checked so far, all matching (in progress)
+
+RETRIEVAL (981 validation label names; 164 hard)
+BM25:   all R@1 0.949 R@4 0.992 MRR 0.971 | hard R@1 0.848 R@4 0.951 MRR 0.901
+Dense:  all R@1 0.945 R@4 0.987 MRR 0.963 | hard R@1 0.787 R@4 0.927 MRR 0.852
+Hybrid: all R@1 0.977 R@4 0.992 MRR 0.984 | hard R@1 0.909 R@4 0.951 MRR 0.932
+
+TRAINING (Qwen3-4B-Instruct-2507, QLoRA 4-bit NF4, r=16, alpha=32, Unsloth, RTX 3060 12 GB, 2 epochs)
+Run 1 (packing on): 26.9 min, peak 9.7 GB, final train loss 0.042, val loss 0.057 -> degenerate output (<tool_call> loop)
+Run 2 (packing off, padding-free off, think block removed): 54.3 min, final train loss 0.028, val loss 0.041
+Run 3 (RAG-style inputs, max length 4096, batch 1 x 8): in progress
+
+VALIDATION RESULTS (first 20 validation products, answer key before the role fix)
+Zero-shot:        role F1 0.479 | irritant P 0.619 R 0.672 | verdict 0.00 | format 1.00 | covered 0.906
+Few-shot (2):     role F1 0.461 | irritant P 0.710 R 0.845 | verdict 0.00 | format 0.95 | covered 0.849
+QLoRA run 1:      role F1 0.194 | irritant P 1.000 R 0.138 | verdict 0.10 | format 0.10 | covered 0.112
+QLoRA run 2:      role F1 0.962 | irritant P 1.000 R 0.983 | verdict 0.95 | format 1.00 | covered 0.996
+Base + RAG:       role F1 0.396 | irritant P 0.418 R 0.569 | verdict 0.00 | format 1.00 | covered 0.976
+QLoRA run 2+RAG:  role F1 0.229 | irritant P 0.982 R 0.948 | verdict 0.55 | format 1.00 | covered 0.986
+
+KEY FINDINGS
+- Few-shot did not improve roles, so fine-tuning is justified.
+- Packing combined with response-only training produced degenerate output; fixed by disabling packing and padding-free.
+- PubChem formulas are misleading for polymers, mixtures and salts; formulas are given only for single substances.
+- CosIng uses both PERFUMING and FRAGRANCE, and several SKIN CONDITIONING subtypes; the role mapping was corrected.
+- A model fine-tuned without RAG context is confused by RAG context, so it is retrained on RAG-style inputs (run 3).

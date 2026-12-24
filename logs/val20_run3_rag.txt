@@ -1,0 +1,14 @@
+QLoRA run 3 + RAG, first 20 validation products (corrected answer key)
+{
+  "role_F1": 0.994,
+  "irritant_precision": 0.983,
+  "irritant_recall": 1.0,
+  "verdict_accuracy": 0.9,
+  "format_ok": 1.0,
+  "ingredients_covered": 0.99,
+  "unsupported_roles": 0.001,
+  "invalid_roles": 0.0,
+  "invented_ingredients": 0.01,
+  "formula_hallucination": 0.009,
+  "formula_accuracy": 0.983
+}

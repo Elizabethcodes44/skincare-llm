@@ -1,0 +1,8 @@
+HALLUCINATION METRICS (first 20 validation products; lower is better except formula_accuracy)
+
+val20_zero_shot          {'invented_ingredients': 0.11, 'invalid_roles': 0.111, 'unsupported_roles': 0.565, 'formula_hallucination': 0.902, 'formula_accuracy': 0.187, 'irritant_hallucination': 0.381}
+val20_few_shot           {'invented_ingredients': 0.136, 'invalid_roles': 0.095, 'unsupported_roles': 0.523, 'formula_hallucination': 0.935, 'formula_accuracy': 0.026, 'irritant_hallucination': 0.29}
+val20_qlora_run1         {'invented_ingredients': 0.05, 'invalid_roles': 0.0, 'unsupported_roles': 0.026, 'formula_hallucination': 0.074, 'formula_accuracy': 0.106, 'irritant_hallucination': 0.0}
+val20_qlora_run2         {'invented_ingredients': 0.025, 'invalid_roles': 0.0, 'unsupported_roles': 0.025, 'formula_hallucination': 0.057, 'formula_accuracy': 0.919, 'irritant_hallucination': 0.0}
+val20_base_rag           {'invented_ingredients': 0.044, 'invalid_roles': 0.592, 'unsupported_roles': 0.668, 'formula_hallucination': 0.336, 'formula_accuracy': 0.843, 'irritant_hallucination': 0.582}
+val20_qlora_run2_rag     {'invented_ingredients': 0.036, 'invalid_roles': 0.792, 'unsupported_roles': 0.833, 'formula_hallucination': 0.0, 'formula_accuracy': 0.043, 'irritant_hallucination': 0.018}

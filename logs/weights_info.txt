@@ -1,0 +1,18 @@
+MODEL WEIGHTS LOG
+
+PRE-TRAINED (base) MODEL
+  Source folder: /home/meta8/.cache/huggingface/hub/models--unsloth--Qwen3-4B-Instruct-2507-unsloth-bnb-4bit/snapshots/7744afa8566e264af1a92a806d8d9aae00cc7c78
+  Layers: 36 | hidden size: 2560 | attention heads: 32 | vocabulary: 151936
+  Weight files: 1 | size on disk: 3.55 GB
+
+FINE-TUNED ADAPTER: lora_run1
+  Base model: unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+  LoRA rank r = 16 | alpha = 32 | dropout = 0
+  Target layers: ['down_proj', 'gate_proj', 'k_proj', 'o_proj', 'q_proj', 'up_proj', 'v_proj']
+  Trained parameters: 33,030,144 | data type: F32 | file size: 132.2 MB
+
+FINE-TUNED ADAPTER: lora_run2
+  Base model: unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+  LoRA rank r = 16 | alpha = 32 | dropout = 0
+  Target layers: ['down_proj', 'gate_proj', 'k_proj', 'o_proj', 'q_proj', 'up_proj', 'v_proj']
+  Trained parameters: 33,030,144 | data type: F32 | file size: 132.2 MB
