@@ -1,10 +1,10 @@
 # skincare-llm
 
-[![DOI](https://zenodo.org/badge/github/1510207876.svg)](https://doi.org/10.5281/zenodo.25604367)
+[![DOI](https://zenodo.org/badge/github/1510207876.svg)](https://doi.org/10.5281/zenodo.25625389)
 
 # Dry-Skin Moisturiser Ingredient Analyser
 
-[![DOI](https://zenodo.org/badge/github/1510207876.svg)](https://doi.org/10.5281/zenodo.25604367)
+[![DOI](https://zenodo.org/badge/github/1510207876.svg)](https://doi.org/10.5281/zenodo.25625389)
 
 A small language model that runs locally on one 12 GB GPU, reads a moisturiser's ingredient list, and explains each ingredient for people with dry skin: its official EU CosIng role, its chemical formula where one exists, possible irritants, and a rule-based verdict.
 
